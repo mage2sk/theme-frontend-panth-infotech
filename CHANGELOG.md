@@ -4,6 +4,11 @@ All notable changes to this extension are documented here. The format
 is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.0.22] - 2026-11-29
+
+### Added
+- PHP 8.5 support. Magento 2.4.9 runs on PHP 8.5; the theme's PHP files were linted on PHP 8.5.
+
 ## [1.0.21] - 2026-10-30
 
 ### Changed
