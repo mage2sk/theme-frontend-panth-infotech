@@ -8,7 +8,7 @@ inherited from the Hyva default theme.
 
 ## Requirements
 
-- PHP `~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0`
+- PHP `~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0`
 - `magento/framework` `^103.0` (Magento Open Source or Adobe Commerce 2.4.x)
 - The Hyva default theme (`hyva-themes/magento2-default-theme`), which provides
   the `Hyva/default` parent theme. It is listed under `suggest` in
